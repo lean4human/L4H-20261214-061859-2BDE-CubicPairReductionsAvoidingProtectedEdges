@@ -1,0 +1,25 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "Equality at five protected edges is allowed in the first case, and a triangle side is excluded from the second case.",
+      "clause": "source-claim",
+      "conclusion": "The selected matching has two unprotected edges, and its reduction is simple and three-edge-connected with at most three shortcuts and a shortcut using a protected edge.",
+      "definitions": "Essential cuts are checked by deleting three distinct edge identities. Clauses for induced edges count only the protected edges internal to the side.",
+      "dependencies": "In a three-edge-connected graph, a three-edge cut yielding a component with at least two vertices on both sides gives exactly two components by the cut size bound.",
+      "hypotheses": "The first case needs at least two protected-free vertices. The second needs a minimal cut side of at least five vertices and one or two internal protected edges.",
+      "nonvacuity": "In the cube a singleton protected edge leaves six protected-free vertices, so the first alternative can hold.",
+      "quantifiers": "The statement ranges over every nonempty protected set on each admissible cubic graph, and allows either exact case of the source.",
+      "scope_and_credit": "This covers both alternatives of Lemma 4.5, including inclusion-minimality across all essential cut sides.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "5ebdcee1400cc569e1466c7fead41956747a98308f45754e8c5ef1868a0482af",
+  "repository": "lean4human/L4H-20261214-061859-2BDE-CubicPairReductionsAvoidingProtectedEdges",
+  "reviewer_operation": "site-review-gZ8rs3FeUVO9aUAPSgu38CJUmHoOVfJvuh89vsPmrwg",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The statement ranges over every nonempty protected set on each admissible cubic graph, and allows either exact case of the source. Essential cuts are checked by deleting three distinct edge identities. Clauses for induced edges count only the protected edges internal to the side. The first case needs at least two protected-free vertices. The second needs a minimal cut side of at least five vertices and one or two internal protected edges. The selected matching has two unprotected edges, and its reduction is simple and three-edge-connected with at most three shortcuts and a shortcut using a protected edge. Equality at five protected edges is allowed in the first case, and a triangle side is excluded from the second case. In the cube a singleton protected edge leaves six protected-free vertices, so the first alternative can hold.",
+  "source_digest": "5366cf6d5dab2be8db36c437b0a2eb2a5fde775ea93156830ae404efefa3abfc",
+  "target_id": "proposition"
+}
