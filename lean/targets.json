@@ -12,19 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "written-result",
-      "state": "preparing",
-      "target_digest": "06f745ff9e2367a634bf5ce913749649bbde3edc1940949da4ec9d62d54d5611",
-      "source": {
-        "revision": "ecd210000dbd58c33b9953fae0f49bf24c327899",
-        "path": "README.md",
-        "sha256": "5366cf6d5dab2be8db36c437b0a2eb2a5fde775ea93156830ae404efefa3abfc",
-        "authors": [
-          "Hojin Chu",
-          "Shinya Fujita"
-        ],
-        "locator": "Page 9, Lemma 4.5",
-        "prior_credit": "Hojin Chu and Shinya Fujita, Removable matchings in cubic graphs, arXiv version one, December 2026."
-      },
       "reading": {
         "en": {
           "statement": "In a simple three-edge-connected cubic graph with nonempty protected set $P$, assume either essential four-edge connectivity, order at least eight, $|P|\\le 5$, and at least two vertices incident to no edge of $P$, or a minimal side of an essential three-edge cut containing at least five vertices and one or two edges of $P$. There is a two-edge matching avoiding $P$ whose reduction is simple and three-edge-connected and has at most three shortcuts, at least one of which runs through a protected edge.",
@@ -36,7 +23,44 @@
           "title": "避开保护边的两边缩减",
           "value": "该条核对原文给出的图论结论及其量词。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "Check the exact order threshold and integer rounding in the statement where applicable. A cubic graph with four vertices is the complete graph.",
+        "correspondence": {
+          "conclusion": "In a simple three-edge-connected cubic graph with nonempty protected set $P$, assume either essential four-edge connectivity, order at least eight, $|P|\\le 5$, and at least two vertices incident to no edge of $P$, or a minimal side of an essential three-edge cut containing at least five vertices and one or two edges of $P$. There is a two-edge matching avoiding $P$ whose reduction is simple and three-edge-connected and has at most three shortcuts, at least one of which runs through a protected edge.",
+          "correspondence": "This result supplies the precise graph-theoretic assertion stated in lemma 4.5.",
+          "definitions": "The selected target file gives the finite graph definitions.",
+          "hypotheses": "Graphs, connectivity and matchings have the scope stated in this result. The order is the number of vertices. The vertex and edge versions of connectivity use their respective deletion rules. The Lean model gives distinct identities to parallel edges.",
+          "reviewer": "site-review-gZ8rs3FeUVO9aUAPSgu38CJUmHoOVfJvuh89vsPmrwg",
+          "scope": "Page 9, Lemma 4.5",
+          "source_statement": "inclusion-minimal"
+        },
+        "dependencies": "Mathlib finite sets, graphs and walks. Multigraph targets label individual edges.",
+        "domains": "Finite vertex sets. Multigraph edge identities and weight domains are explicit where used.",
+        "evidence": {
+          "audit_sha256": "c311d5c532b88990f3c15712d86cfbdd9b7ef27f776ba8102fbe94eac8a7037a",
+          "owner_pull_request": 1,
+          "proposal_sha256": "5ebdcee1400cc569e1466c7fead41956747a98308f45754e8c5ef1868a0482af"
+        },
+        "nonvacuity": "Complete and bipartite cubic graphs supply simple finite controls. Larger-order universal claims quantify every graph above the threshold.",
+        "preparer": "site-publication-ecd210000dbd58c33b9953fae0f49bf24c327899",
+        "reviewer": "site-review-gZ8rs3FeUVO9aUAPSgu38CJUmHoOVfJvuh89vsPmrwg",
+        "source_sha256": "5366cf6d5dab2be8db36c437b0a2eb2a5fde775ea93156830ae404efefa3abfc",
+        "target_digest": "06f745ff9e2367a634bf5ce913749649bbde3edc1940949da4ec9d62d54d5611"
+      },
+      "source": {
+        "authors": [
+          "Hojin Chu",
+          "Shinya Fujita"
+        ],
+        "locator": "Page 9, Lemma 4.5",
+        "path": "README.md",
+        "prior_credit": "Hojin Chu and Shinya Fujita, Removable matchings in cubic graphs, arXiv version one, December 2026.",
+        "revision": "ecd210000dbd58c33b9953fae0f49bf24c327899",
+        "sha256": "5366cf6d5dab2be8db36c437b0a2eb2a5fde775ea93156830ae404efefa3abfc"
+      },
+      "state": "ready",
+      "target_digest": "06f745ff9e2367a634bf5ce913749649bbde3edc1940949da4ec9d62d54d5611"
     }
   }
 }
